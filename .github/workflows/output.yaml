@@ -1,0 +1,10 @@
+name: Output
+
+on: issues
+
+jobs:
+    Output:
+        runs-on: ubuntu-latest
+        steps:
+        - name: Printing Output
+          run: echo "${{github}}"
